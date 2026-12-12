@@ -6,6 +6,14 @@
 
 A reproducible local web application for phylogenetic typing of *Orientia tsutsugamushi* TSA56 sequences. It accepts Sanger AB1 chromatograms and FASTA sequences and produces reference-aligned sequences, IQ-TREE phylogenies, genotype assignments and downloadable analysis records.
 
+## How to cite
+
+If you use this tool in your research, please cite the following article and [report the software version](docs/CITATION.md) you used.
+
+Yang X, Liu G, Zou X, Liu Y, Wu X, Chang Y, Liu L, Xia X, Feng Y. [A high-resolution nested PCR assay for genotyping *Orientia tsutsugamushi* based on a defined 700 bp segment of the TSA56 gene](<https://www.ijidonline.com/article/S1201-9712(26)00694-6/fulltext>). *International Journal of Infectious Diseases*. 2026;171:109059.
+
+[DOI 10.1016/j.ijid.2026.109059](https://doi.org/10.1016/j.ijid.2026.109059) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/42612784/)
+
 ## Analysis interface
 
 ![Orientia TSA56 Phylogenetic Typing analysis interface](docs/images/analysis-interface.png)

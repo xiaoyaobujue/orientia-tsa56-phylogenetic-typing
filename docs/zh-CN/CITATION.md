@@ -1,8 +1,16 @@
 # 引用
 
+## 方法论文
+
+使用本网站或本地软件开展研究时，请引用以下论文，并注明所用的软件版本。
+
+Yang X, Liu G, Zou X, Liu Y, Wu X, Chang Y, Liu L, Xia X, Feng Y. [A high-resolution nested PCR assay for genotyping *Orientia tsutsugamushi* based on a defined 700 bp segment of the TSA56 gene](<https://www.ijidonline.com/article/S1201-9712(26)00694-6/fulltext>). *International Journal of Infectious Diseases*. 2026;171:109059.
+
+[DOI 10.1016/j.ijid.2026.109059](https://doi.org/10.1016/j.ijid.2026.109059) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/42612784/)
+
 ## 软件引用
 
-按照 `CITATION.cff` 提供的元数据引用，并注明分析实际使用的软件版本。
+[CITATION.cff](../../CITATION.cff) 中的首选引用为上述论文。单独引用软件时，请使用文件顶层的软件名称、贡献者和发布信息。
 
 ## Methods 建议文字
 

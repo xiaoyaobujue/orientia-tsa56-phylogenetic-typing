@@ -15,3 +15,32 @@ keywords:
   - phylogenetics
   - genotyping
   - Sanger sequencing
+preferred-citation:
+  type: article
+  authors:
+    - family-names: Yang
+      given-names: Xianyao
+    - family-names: Liu
+      given-names: Gaowen
+    - family-names: Zou
+      given-names: Xiu
+    - family-names: Liu
+      given-names: Yang
+    - family-names: Wu
+      given-names: Xinlin
+    - family-names: Chang
+      given-names: Yingchao
+    - family-names: Liu
+      given-names: Li
+    - family-names: Xia
+      given-names: Xueshan
+    - family-names: Feng
+      given-names: Yue
+  title: "A high-resolution nested PCR assay for genotyping Orientia tsutsugamushi based on a defined 700 bp segment of the TSA56 gene"
+  journal: "International Journal of Infectious Diseases"
+  year: 2026
+  month: 10
+  volume: 171
+  start: 109059
+  doi: "10.1016/j.ijid.2026.109059"
+  url: "https://www.ijidonline.com/article/S1201-9712(26)00694-6/fulltext"

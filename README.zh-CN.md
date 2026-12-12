@@ -4,6 +4,14 @@
 
 这是一个用于恙虫东方体（*Orientia tsutsugamushi*）TSA56 系统发育分型的可复现本地网页工具。软件支持 Sanger AB1 峰图和 FASTA 序列输入，输出参考比对、IQ-TREE 系统发育树、基因型判定及可下载的分析记录。
 
+## 推荐引用
+
+使用本工具开展研究时，请引用以下论文，并注明[所用的软件版本](docs/zh-CN/CITATION.md)。
+
+Yang X, Liu G, Zou X, Liu Y, Wu X, Chang Y, Liu L, Xia X, Feng Y. [A high-resolution nested PCR assay for genotyping *Orientia tsutsugamushi* based on a defined 700 bp segment of the TSA56 gene](<https://www.ijidonline.com/article/S1201-9712(26)00694-6/fulltext>). *International Journal of Infectious Diseases*. 2026;171:109059.
+
+[DOI 10.1016/j.ijid.2026.109059](https://doi.org/10.1016/j.ijid.2026.109059) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/42612784/)
+
 ## 分析界面
 
 ![恙虫东方体 TSA56 系统发育分型分析界面](docs/images/analysis-interface.png)

@@ -1,8 +1,16 @@
 # Citation
 
+## Research article
+
+If you use the website or the local software in your research, please cite the following article and report the software version you used.
+
+Yang X, Liu G, Zou X, Liu Y, Wu X, Chang Y, Liu L, Xia X, Feng Y. [A high-resolution nested PCR assay for genotyping *Orientia tsutsugamushi* based on a defined 700 bp segment of the TSA56 gene](<https://www.ijidonline.com/article/S1201-9712(26)00694-6/fulltext>). *International Journal of Infectious Diseases*. 2026;171:109059.
+
+[DOI 10.1016/j.ijid.2026.109059](https://doi.org/10.1016/j.ijid.2026.109059) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/42612784/)
+
 ## Software citation
 
-Use the metadata in `CITATION.cff` and cite the software version used in the analysis.
+The preferred citation in [CITATION.cff](../CITATION.cff) is the article above. To cite the software separately, use the software title, contributors and release information at the top of that file.
 
 ## Methods statement
 

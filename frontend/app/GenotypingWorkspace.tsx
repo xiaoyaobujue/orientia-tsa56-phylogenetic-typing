@@ -64,6 +64,7 @@ const copy = {
     navLabel: "Supporting links",
     methods: "Methods",
     citation: "Citation",
+    citeArticle: "Please cite",
     workflowLabel: "Analysis workflow",
     workflowEyebrow: "WORKFLOW",
     workflowInput: "AB1 QC/assembly or FASTA input",
@@ -154,6 +155,7 @@ const copy = {
     navLabel: "辅助链接",
     methods: "方法",
     citation: "引用",
+    citeArticle: "请引用本文",
     workflowLabel: "固定分析流程",
     workflowEyebrow: "分析流程",
     workflowInput: "AB1 质控/拼接或 FASTA 输入",
@@ -836,6 +838,20 @@ export function GenotypingWorkspace() {
         </nav>
       </header>
 
+      <aside id="citation" className="paper-citation" aria-label={t.citeArticle}>
+        <strong>{t.citeArticle}</strong>
+        <div lang="en">
+          <a className="paper-title" href="https://www.ijidonline.com/article/S1201-9712(26)00694-6/fulltext" target="_blank" rel="noreferrer">
+            A high-resolution nested PCR assay for genotyping <i>Orientia tsutsugamushi</i> based on a defined 700 bp segment of the TSA56 gene
+          </a>
+          <div className="paper-details">
+            <span>Yang X et al. <i>Int J Infect Dis.</i> 2026;171:109059.</span>
+            <a href="https://doi.org/10.1016/j.ijid.2026.109059" target="_blank" rel="noreferrer">DOI 10.1016/j.ijid.2026.109059</a>
+            <a href="https://pubmed.ncbi.nlm.nih.gov/42612784/" target="_blank" rel="noreferrer">PubMed</a>
+          </div>
+        </div>
+      </aside>
+
       <section className="workflow-strip" id="workflow" aria-label={t.workflowLabel}>
         <span className="eyebrow">{t.workflowEyebrow}</span>
         <strong>{t.workflowInput}</strong>
@@ -1191,7 +1207,7 @@ export function GenotypingWorkspace() {
         </div>
       )}
 
-      <footer id="citation">
+      <footer>
         <span>{t.researchOnly}</span>
         <span>V1.1 · 60ref · MAFFT 7.525 · IQ-TREE 3.0.1</span>
       </footer>
