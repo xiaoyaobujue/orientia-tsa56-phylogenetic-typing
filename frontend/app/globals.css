@@ -79,23 +79,6 @@ nav span { opacity: .55; cursor: not-allowed; }
 .language-toggle button:last-child { border-right: 0; }
 .language-toggle button.active { background: var(--green); color: white; }
 
-.paper-citation {
-  display: flex;
-  align-items: baseline;
-  gap: 4px 16px;
-  margin: 0 4px 18px;
-  padding-left: 14px;
-  border-left: 3px solid var(--green);
-  font-size: .88rem;
-  line-height: 1.5;
-  overflow-wrap: anywhere;
-}
-.paper-citation strong { flex: none; color: var(--green-dark); }
-.paper-citation a { color: var(--green-dark); text-underline-offset: 3px; }
-.paper-citation a:hover { color: var(--green); }
-.paper-title { font-weight: 600; }
-.paper-details { display: flex; flex-wrap: wrap; gap: 3px 16px; margin-top: 4px; color: #40564f; font-size: .8rem; }
-
 .workflow-strip {
   display: flex;
   align-items: center;
@@ -295,6 +278,23 @@ tbody tr:last-child td { border-bottom: 0; }
 .tree-dialog .tree-controls { flex: 0 0 auto; }
 .tree-viewport.is-expanded { flex: 1 1 auto; min-height: 0; max-height: none; border: 0; }
 
+.paper-citation {
+  display: flex;
+  align-items: baseline;
+  gap: 4px 16px;
+  margin: 20px 4px 0;
+  padding-top: 14px;
+  border-top: 1px solid var(--line);
+  font-size: .84rem;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+.paper-citation strong { flex: none; color: #40564f; }
+.paper-citation a { color: var(--green-dark); text-underline-offset: 3px; }
+.paper-citation a:hover { color: var(--green); }
+.paper-title { font-weight: 500; }
+.paper-details { display: flex; flex-wrap: wrap; gap: 3px 16px; margin-top: 4px; color: #40564f; font-size: .8rem; }
+
 footer { display: flex; justify-content: space-between; gap: 18px; padding: 18px 4px 0; color: #73857f; font-size: .7rem; }
 
 button:focus-visible, input:focus-visible, a:focus-visible, .upload-zone:focus-within { outline: 3px solid rgba(8,120,95,.25); outline-offset: 2px; }
@@ -318,7 +318,7 @@ button:focus-visible, input:focus-visible, a:focus-visible, .upload-zone:focus-w
 @media (max-width: 600px) {
   main { width: min(100% - 18px, 520px); padding-top: 12px; }
   .brand h1 { font-size: 1.24rem; }
-  .paper-citation { flex-direction: column; padding-left: 10px; }
+  .paper-citation { flex-direction: column; }
   .workflow-strip i { display: none; }
   .workflow-strip strong { width: 100%; }
   .mode-tabs button { font-size: .75rem; }

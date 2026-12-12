@@ -37,14 +37,16 @@ test("methods and citation links open the matching language documentation", () =
   assert.doesNotMatch(workspaceSource, /href="#(?:workflow|citation)"/);
 });
 
-test("the bilingual workspace links to the published IJID article and its records", () => {
+test("the bilingual page lists the IJID article below the analysis workspace", () => {
   const citation = workspaceSource.match(/<aside id="citation"[\s\S]*?<\/aside>/)?.[0];
   assert.ok(citation);
+  assert.ok(workspaceSource.indexOf(citation) > workspaceSource.indexOf('className="workspace-grid"'));
+  assert.doesNotMatch(workspaceSource, /Please cite|请引用本文/);
   assert.ok(citation.includes('href="https://www.ijidonline.com/article/S1201-9712(26)00694-6/fulltext"'));
   assert.ok(citation.includes('href="https://doi.org/10.1016/j.ijid.2026.109059"'));
   assert.ok(citation.includes('href="https://pubmed.ncbi.nlm.nih.gov/42612784/"'));
-  assert.match(workspaceSource, /citeArticle: "Please cite"/);
-  assert.match(workspaceSource, /citeArticle: "请引用本文"/);
+  assert.match(workspaceSource, /relatedPublication: "Related publication"/);
+  assert.match(workspaceSource, /relatedPublication: "相关文献"/);
 });
 
 test("input area accepts dropped files and folders in every analysis mode", () => {
